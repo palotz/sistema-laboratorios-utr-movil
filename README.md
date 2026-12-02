@@ -118,3 +118,5 @@ El flujo requerido para la entrega usa `main` para versiones finales, `develop` 
 - Generar e instalar el APK local de release y adjuntarlo como entregable.
 - Añadir el enlace compartido de Figma a la entrega. La URL pública de despliegue web corresponde al repositorio web, no a este repositorio móvil.
 - Validar con el backend cualquier endpoint adicional señalado arriba y confirmar si el monitor debe actualizarse automáticamente: la pantalla actual obtiene los datos desde la API, pero eso por sí solo no garantiza actualización en tiempo real.
+## Link de figma para que vean el proceso creativo
+https://www.figma.com/design/OTEwPChh21BbCeQUnPLG8X/labs?node-id=0-1&t=1G5wRBvLC2wBg8cb-1
